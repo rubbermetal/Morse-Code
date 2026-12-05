@@ -69,3 +69,7 @@ The tests need no sound card and no pygame: playback is tested against a fake.
 | `src/morse/tone.py` | the schedule to 16-bit audio, plus WAV writing |
 | `src/morse/player.py` | plays the audio through pygame |
 | `src/morse/cli.py` | the `morse` command |
+
+## License
+
+GNU General Public License v3 or later — see [LICENSE](LICENSE).
