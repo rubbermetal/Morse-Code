@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "txt-morse"
+version = "0.2.0"
+description = "Type a message, hear it as Morse code"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["pygame-ce>=2.4"]
+
+[project.scripts]
+morse = "morse.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
